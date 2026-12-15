@@ -4,7 +4,7 @@ title: "Simulador do ciclo Kalina KCS11 para OTEC"
 abstract: "Simulador interativo, executado no navegador, do ciclo Kalina KCS11 aplicado à conversão de energia térmica oceânica (OTEC). Permite escolher o local da usina e a profundidade de captação da água fria e calcula o ciclo termodinâmico, a energia gerada e o desempenho em relação ao ciclo Rankine e ao limite de Carnot."
 type: software
 version: 1.0.0
-# doi: 10.5281/zenodo.1234567
+# doi: 10.5281/zenodo.25221028
 license: MIT
 repository-code: "https://github.com/VictorHMachado/kalina-otec-simulador"
 url: "https://VictorHMachado.github.io/kalina-otec-simulador/"
