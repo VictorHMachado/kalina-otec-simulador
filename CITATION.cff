@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Se usar este simulador, cite-o como abaixo."
+title: "Simulador do ciclo Kalina KCS11 para OTEC"
+abstract: "Simulador interativo, executado no navegador, do ciclo Kalina KCS11 aplicado à conversão de energia térmica oceânica (OTEC). Permite escolher o local da usina e a profundidade de captação da água fria e calcula o ciclo termodinâmico, a energia gerada e o desempenho em relação ao ciclo Rankine e ao limite de Carnot."
+type: software
+version: 1.0.0
+# doi: 10.5281/zenodo.1234567
+license: MIT
+repository-code: "https://github.com/VictorHMachado/kalina-otec-simulador"
+url: "https://VictorHMachado.github.io/kalina-otec-simulador/"
+keywords:
+  - Kalina cycle
+  - KCS11
+  - ocean thermal energy conversion
+  - OTEC
+  - ammonia-water mixture
+authors:
+  - family-names: "Pecora Rodrigues"
+    given-names: "Cauã"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Nunes Rodrigues"
+    given-names: "Davi Junio"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Pereira Giacometti"
+    given-names: "Giovanni"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Braga Neves"
+    given-names: "Lucas"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Oliveira"
+    name-particle: "de"
+    given-names: "Joseph Andrade Borges"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Silvino Machado"
+    given-names: "Victor Hugo"
+    orcid: "https://orcid.org/0009-0008-3987-8255"
+  - family-names: "Dias Pimenta"
+    given-names: "João Manuel"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
