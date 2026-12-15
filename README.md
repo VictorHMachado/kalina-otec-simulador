@@ -20,7 +20,7 @@ Simulador interativo do ciclo Kalina KCS11 aplicado à conversão de energia té
 
 ## Como citar
 
-PECORA RODRIGUES, Cauã; NUNES RODRIGUES, Davi Junio; PEREIRA GIACOMETTI, Giovanni; BRAGA NEVES, Lucas; OLIVEIRA, Joseph Andrade Borges de; SILVINO MACHADO, Victor Hugo; DIAS PIMENTA, João Manuel. **Simulador do ciclo Kalina KCS11 para OTEC**. Versão 1.0.0. [S. l.]: Zenodo, 2026. Software. DOI: 10.5281/zenodo.1234567.
+PECORA RODRIGUES, Cauã; NUNES RODRIGUES, Davi Junio; PEREIRA GIACOMETTI, Giovanni; BRAGA NEVES, Lucas; OLIVEIRA, Joseph Andrade Borges de; SILVINO MACHADO, Victor Hugo; DIAS PIMENTA, João Manuel. **Simulador do ciclo Kalina KCS11 para OTEC**. Versão 1.0.0. [S. l.]: Zenodo, 2026. Software. DOI: 10.5281/zenodo.25221028.
 
 O botão **Cite this repository**, na coluna da direita, gera a citação em outros formatos (APA e BibTeX).
 
